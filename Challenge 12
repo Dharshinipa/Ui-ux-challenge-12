@@ -1,0 +1,74 @@
+# Challenge #11 — Basic Dropdown Menu (UI Only)
+
+A clean dropdown menu UI with icons and labels for **Bookmarks**, **Search**, **Settings**, and **Logout**.  
+The **Logout** option is highlighted in red to draw attention.
+
+![Preview](https://raw.githubusercontent.com/redouiweb/redoui-imgs/refs/heads/main/images/challenges/12.png)
+
+---
+
+## 🎨 Design — Step by Step (Figma UI)
+
+### 1) Create the Dropdown Container
+- Draw a **Frame/Rectangle** (`220 × 240 px` approx).
+- Fill color → `#FFFFFF`.
+- Corner radius → `12px`.
+- Add **Drop Shadow**: Blur `15`, Y `8`, Opacity `20%`.
+
+---
+
+### 2) Apply Auto Layout
+- Set the frame to **Auto Layout → Vertical**.
+- Padding → `12px` all sides.
+- Spacing between items → `10px`.
+
+---
+
+### 3) Add Menu Items
+Create **four rows** (horizontal auto layout):
+1. **Bookmarks**
+2. **Search**
+3. **Settings**
+4. **Logout**
+
+Each row:
+- Layout → **Horizontal Auto Layout**.
+- Spacing between icon and text → `10px`.
+- Height → `40–44 px`.
+- Icon (20px) + Text (16px, Medium, color `#333`).
+
+---
+
+### 4) Insert Icons
+Use icons from Figma plugins (Feather / Material Icons).  
+- **Bookmarks** → Bookmark icon  
+- **Search** → Search icon  
+- **Settings** → Settings gear icon  
+- **Logout** → Log out icon  
+
+Icon size → `20px`.  
+Color → Dark gray `#333`.
+
+---
+
+### 5) Highlight Logout
+- **Text color** → `#E63946`.  
+- **Icon color** → `#E63946`.  
+
+This makes Logout stand out from other options.
+
+---
+
+### 6) Add Hover/Active States (Optional)
+- **Hover background** → `#F5F5F5`.  
+- **Active/Pressed background** → `#EAEAEA`.  
+
+---
+
+## ✅ Final Look
+- A **white dropdown card** with soft shadow.  
+- Items aligned with **icon left + text right**.  
+- **Logout** emphasized in red.  
+- Smooth hover states for realism.  
+
+---
